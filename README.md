@@ -1,6 +1,6 @@
 # Take Home Assessment
 
-This script contained in `solution.py` identifies the following information for a given json input: Top 5 largest by indexes by size, top 5 largest indexes by shard count and top 5 "offenders" (defined as any index storing too much data for their shard count) and recommended shard count. This script implements the following:
+The script contained in `solution.py` identifies the following information for a given json input: Top 5 largest by indexes by size, top 5 largest indexes by shard count and top 5 "offenders" (defined as any index storing too much data for their shard count) and recommended shard count. This script implements the following:
 
 - Local testing via JSON file or live server API access
 - Includes a `--start-date` flag to analyze specific 7-day windows in the past. This also allowed me to be able to test on the indexes.json file given as no data for 2026 was present.
