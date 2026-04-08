@@ -21,13 +21,13 @@ pip install requests
 To analyze the `indexes.json` file provided with the project:
 
 ```bash
-python template.py --debug
+python solution.py --debug
 ```
 
 To specify the json file to be analyzed:
 
 ```bash
-python template.py --debug --input-file "test_file_name"
+python solution.py --debug --input-file "test_file_name"
 ```
 
 ### 2. Live API Mode
@@ -35,7 +35,7 @@ python template.py --debug --input-file "test_file_name"
 Fetch data from a live endpoint for the last 7 days:
 
 ```bash
-python template.py --endpoint "live_API_server"
+python solution.py --endpoint "live_API_server"
 ```
 
 ### 3. Historical Analysis
@@ -43,7 +43,7 @@ python template.py --endpoint "live_API_server"
 Analyze a 7-day window starting from a specific date:
 
 ```bash
-python template.py --endpoint "live_API_server" --start-date "2025-04-10" --days 7
+python solution.py --endpoint "live_API_server" --start-date "2025-04-10" --days 7
 ```
 
 ## Design Assumptions & Logic
